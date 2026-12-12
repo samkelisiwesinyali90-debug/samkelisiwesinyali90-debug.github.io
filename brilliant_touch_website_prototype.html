@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0b0b">
+<title>Brilliant Touch Asthetics Salon | Beauty, Skin & Wellness</title>
+<style>
+:root{--bg:#0b0b0b;--panel:#151515;--panel2:#1d1d1d;--gold:#c5a059;--gold2:#ead6a6;--ink:#f4f0e8;--muted:#aaa49a;--line:#34302a;--green:#8fc49b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Montserrat,Arial,sans-serif}a{color:var(--gold2)}button,input,select,textarea{font:inherit}button,.button{border:0;border-radius:9px;padding:12px 17px;background:var(--gold);color:#111;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}button:hover,.button:hover{filter:brightness(1.08)}button.secondary{background:transparent;color:var(--gold2);border:1px solid var(--gold)}button.danger{background:#572d2d;color:#fff}input,select,textarea{width:100%;background:#090909;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:11px}label{display:block;font-size:12px;color:var(--gold2);margin:10px 0 5px}.wrap{width:min(1120px,92%);margin:auto}.top{position:sticky;top:0;z-index:5;background:#0b0b0bed;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.nav{display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:68px}.brand{font-family:Georgia,serif;letter-spacing:2px;font-size:18px}.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{text-decoration:none;color:var(--ink);font-size:12px;text-transform:uppercase;letter-spacing:1px}.hero{min-height:470px;display:grid;place-items:center;text-align:center;padding:75px 0;background:linear-gradient(#000b,#000d),url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1800&q=80') center/cover}.eyebrow{color:var(--gold2);letter-spacing:3px;text-transform:uppercase;font-size:11px;font-weight:700}.hero h1{font:clamp(38px,7vw,70px)/1.05 Georgia,serif;margin:15px 0;color:var(--gold2)}h2{font:38px Georgia,serif;margin:0 0 10px}h3{font:25px Georgia,serif;color:var(--gold2);margin:0 0 12px}.lead{max-width:650px;margin:0 auto 24px;color:#ddd}.section{padding:65px 0;border-bottom:1px solid #24211d}.center{text-align:center}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:20px}.service{display:flex;justify-content:space-between;gap:15px;border-bottom:1px solid #302c26;padding:10px 0}.service:last-child{border:0}.price{font-weight:700;color:#fff;white-space:nowrap}.promo{border:1px solid var(--gold);background:linear-gradient(135deg,#211b10,#111);padding:20px;border-radius:15px}.promo .price{font-size:24px;color:var(--gold2)}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.wide{grid-column:1/-1}.note{font-size:12px;color:var(--muted)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.hidden{display:none!important}.admin{background:#101010;border:1px solid var(--gold);border-radius:15px;padding:22px;margin:25px auto}.admin h3{margin-top:20px}.adminrow{display:grid;grid-template-columns:1.4fr 1fr auto;gap:8px;align-items:end;padding:10px 0;border-bottom:1px solid var(--line)}.footer{padding:35px 0;text-align:center;color:var(--muted);font-size:12px}.pill{display:inline-block;border:1px solid var(--gold);color:var(--gold2);border-radius:30px;padding:3px 10px;font-size:11px}.warning{background:#2b2417;border:1px solid #71582a;color:#f0dba9;padding:12px;border-radius:9px;font-size:13px}.success{color:var(--green)}@media(max-width:700px){.nav{align-items:flex-start;padding:12px 0;flex-direction:column}.navlinks{gap:10px}.formgrid{grid-template-columns:1fr}.wide{grid-column:auto}.adminrow{grid-template-columns:1fr}.hero{min-height:420px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <div class="brand">BRILLIANT TOUCH</div>
+  <nav class="navlinks"><a href="#home">Home</a><a href="#services">Services & Prices</a><a href="#offers">Specials</a><a href="#policy">Policy</a><a href="#book">Book</a></nav>
+  <button class="secondary" id="adminToggle" type="button">Owner tools</button>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div class="eyebrow">Brilliant Touch Asthetics Salon</div>
+  <h1>Beauty, Skin<br>&amp; Wellness</h1>
+  <p class="lead">A considered beauty experience for healthy-looking skin, beautiful details and time to unwind.</p>
+  <div class="actions" style="justify-content:center"><a class="button" href="#book">Request an Appointment</a><a class="button secondary" href="#services">Explore Services</a></div>
+  <p class="note">Sasol Garage next to King George Hospital, Sydenham · Call or WhatsApp 067 098 0164</p>
+</div></section>
+
+<section class="section" id="offers"><div class="wrap">
+  <div class="center"><div class="eyebrow">Limited-time experiences</div><h2>Special Offers</h2><p class="muted">Seasonal treatments and salon promotions. Offers show here only while their dates are active.</p></div>
+  <div class="grid" id="promoList" style="margin-top:25px"></div>
+</div></section>
+
+<section class="section" id="services"><div class="wrap">
+  <div class="center"><div class="eyebrow">Our treatment menu</div><h2>Services &amp; Prices</h2><p class="muted">Please confirm the final price when your appointment is confirmed.</p></div>
+  <div id="serviceList" class="grid" style="margin-top:25px"></div>
+</div></section>
+
+<section class="section" id="book"><div class="wrap">
+  <div class="center"><div class="eyebrow">Your next appointment</div><h2>Request a Booking</h2><p class="muted">Complete the form to send your request to WhatsApp. Your appointment is not confirmed until the salon confirms it.</p></div>
+  <div class="card" style="max-width:760px;margin:25px auto">
+    <div class="promo center"><div class="eyebrow">Booking deposit</div><h3>R100 deposit</h3><p class="note">Use the Capitec PayMe link, then send proof of payment with your WhatsApp booking request. Payment is checked by the salon; it is not automatically verified by this website.</p><a class="button" target="_blank" rel="noopener" href="https://pay.capitecbank.co.za/payme/ZS61SQ">Pay via Capitec PayMe</a></div>
+    <form id="bookingForm">
+      <div class="formgrid">
+        <div><label for="clientName">Full name *</label><input id="clientName" required autocomplete="name"></div>
+        <div><label for="clientPhone">Your phone / WhatsApp *</label><input id="clientPhone" required type="tel" autocomplete="tel"></div>
+        <div><label for="clientService">Service *</label><select id="clientService" required><option value="">Choose a service</option></select></div>
+        <div><label for="clientDate">Preferred date *</label><input id="clientDate" type="date" required></div>
+        <div><label for="clientTime">Preferred time *</label><input id="clientTime" type="time" required></div>
+        <div><label for="offerChoice">Special offer (if applicable)</label><select id="offerChoice"><option value="">No special offer</option></select></div>
+        <div class="wide"><label for="clientNotes">Notes (optional)</label><textarea id="clientNotes" rows="3" placeholder="Tell us about your preferred treatment or any relevant sensitivities."></textarea></div>
+      </div>
+      <p class="note">Please do not send highly sensitive medical information through this form. The salon may arrange a private consultation before treatment.</p>
+      <button type="submit" style="width:100%;margin-top:12px">Send booking request on WhatsApp</button>
+    </form>
+  </div>
+</div></section>
+
+<section class="section" id="policy"><div class="wrap" style="max-width:850px">
+  <div class="center"><div class="eyebrow">A few things to know</div><h2>Booking Policy</h2></div>
+  <div class="card">
+    <h3>Appointments &amp; deposits</h3><p>Appointments are requested in advance. A fixed R100 deposit is requested to secure a booking. Please use the payment link above and send proof of payment by WhatsApp. The salon confirms the appointment after checking availability and payment.</p>
+    <h3>Cancellations &amp; late arrivals</h3><p>Please give at least 24 hours' notice if you need to cancel or reschedule. Please arrive 5–10 minutes early. Late arrival may shorten the treatment or require rescheduling.</p>
+    <h3>Treatment preparation</h3><p>Please tell your therapist about relevant allergies, sensitivities, medication or recent skin treatments during your consultation. An assessment may be required before some treatments.</p>
+    <h3>Walk-ins &amp; refunds</h3><p>Walk-ins are welcome when availability allows. If you have a concern about a completed service, contact the salon so it can be discussed fairly. Consumer rights under applicable South African law remain unaffected by this policy.</p>
+    <p class="note">Please review this policy and have it checked for compliance before publishing.</p>
+  </div>
+</div></section>
+</main>
+
+<section class="wrap admin hidden" id="adminPanel">
+  <div class="eyebrow">Local preview management</div><h2>Owner Tools</h2>
+  <div class="warning"><strong>Prototype notice:</strong> These controls save changes only in this browser using local storage. There is no secure owner login, shared database or cross-device sync yet. Do not treat this panel as a secure production admin system.</div>
+  <h3>Add a service</h3>
+  <form id="serviceForm" class="formgrid">
+    <div><label>Service name</label><input id="newServiceName" required></div>
+    <div><label>Category</label><input id="newServiceCategory" required placeholder="e.g. Skin Treatment"></div>
+    <div><label>Price in rand</label><input id="newServicePrice" type="number" min="0" step="1" required></div>
+    <div><label>Short description (optional)</label><input id="newServiceDesc"></div>
+    <div class="wide"><button type="submit">Add service</button></div>
+  </form>
+  <h3>Edit current services</h3><div id="adminServices"></div>
+  <h3>Create a special offer</h3>
+  <form id="promoForm" class="formgrid">
+    <div><label>Offer title</label><input id="promoTitle" required></div>
+    <div><label>Service / package</label><input id="promoService" required></div>
+    <div><label>Regular price (R)</label><input id="promoRegular" type="number" min="0" step="1" required></div>
+    <div><label>Special price (R)</label><input id="promoPrice" type="number" min="0" step="1" required></div>
+    <div><label>Start date</label><input id="promoStart" type="date" required></div>
+    <div><label>End date</label><input id="promoEnd" type="date" required></div>
+    <div class="wide"><label>Description / conditions</label><textarea id="promoDesc" rows="2"></textarea></div>
+    <div class="wide"><button type="submit">Save promotion</button></div>
+  </form>
+  <h3>Manage promotions</h3><div id="adminPromos"></div>
+  <div class="actions"><button class="secondary" id="exportData" type="button">Export my website data</button><button class="danger" id="resetData" type="button">Reset demo data</button></div>
+  <p class="note">Export a backup before resetting. Imported/exported data is for this prototype only.</p>
+</section>
+
+<footer class="footer"><div class="wrap">
+  <div class="brand">BRILLIANT TOUCH ASTHETICS SALON</div><p style="color:var(--gold2)">BEAUTY • SKIN • WELLNESS</p>
+  <p>Sasol Garage next to King George Hospital, Sydenham · Call or WhatsApp: 067 098 0164</p>
+  <p>© <span id="year"></span> Brilliant Touch Asthetics Salon. All rights reserved.</p>
+</div></footer>
+
+<script>
+const WA_NUMBER = "27670980164";
+const PAY_LINK = "https://pay.capitecbank.co.za/payme/ZS61SQ";
+const DEFAULT_SERVICES = [
+ {id:1,category:"Skin Treatment",name:"Dermaplaning + Steaming",price:350,description:""},
+ {id:2,category:"Skin Treatment",name:"Hydrafacial + Redlight Therapy",price:500,description:""},
+ {id:3,category:"Skin Treatment",name:"Skin Tag Removal",price:300,description:""},
+ {id:4,category:"Skin Treatment",name:"Chemical Peel",price:600,description:""},
+ {id:5,category:"Skin Treatment",name:"Algae Peel",price:800,description:""},
+ {id:6,category:"Skin Treatment",name:"Microneedling + Derma",price:950,description:""},
+ {id:7,category:"Skin Treatment",name:"Microneedling",price:700,description:""},
+ {id:8,category:"Brows & Lashes",name:"Cluster Lashes",price:100,description:""},
+ {id:9,category:"Brows & Lashes",name:"Brow Lamination & Tint",price:350,description:""},
+ {id:10,category:"Brows & Lashes",name:"Microblading Brows",price:500,description:""},
+ {id:11,category:"Brows & Lashes",name:"Shading Brows",price:900,description:""},
+ {id:12,category:"Brows & Lashes",name:"Combination Brows",price:1200,description:""},
+ {id:13,category:"Brows & Lashes",name:"Brow Retouch",price:250,description:""},
+ {id:14,category:"Massage",name:"Full Body Stone or Full Body Massage",price:650,description:"Confirm duration and treatment details when booking."},
+ {id:15,category:"Massage",name:"Full Body Massage — 90 minutes",price:800,description:""},
+ {id:16,category:"Massage",name:"Full Back Massage — 30 minutes",price:350,description:""},
+ {id:17,category:"Massage",name:"Full Back Massage — 60 minutes",price:500,description:""},
+ {id:18,category:"Massage",name:"Head, Neck & Shoulder — 30 minutes",price:300,description:""},
+ {id:19,category:"Massage",name:"Head, Neck & Shoulder — 60 minutes",price:400,description:""},
+ {id:20,category:"Pedi Treatment",name:"Foot Scrub Treatment",price:200,description:""},
+ {id:21,category:"Pedi Treatment",name:"Ionic Foot Detox",price:500,description:""},
+ {id:22,category:"Pedi Treatment",name:"Nail Reduction",price:200,description:""},
+ {id:23,category:"Pedi Treatment",name:"Callus / Heel Peel",price:250,description:""},
+ {id:24,category:"Nails",name:"Gel Overlay Hands (Rubber Base)",price:200,description:""},
+ {id:25,category:"Nails",name:"Gel Toes",price:120,description:"Updated to the latest price you supplied."},
+ {id:26,category:"Nails",name:"French Tips",price:250,description:""},
+ {id:27,category:"Nails",name:"French Overlay",price:230,description:""},
+ {id:28,category:"Nails",name:"Soak Off",price:60,description:""},
+ {id:29,category:"Nails",name:"Buff & Shine",price:100,description:""},
+ {id:30,category:"Nails",name:"Nail Art",price:10,description:"Per nail."},
+ {id:31,category:"Nails",name:"Nail Repair",price:30,description:""},
+ {id:32,category:"Nails",name:"French Toes",price:180,description:"Updated to the latest price you supplied."},
+ {id:33,category:"Nails",name:"Soft Gel French / Regular",price:320,description:"Regular supplied price R280."},
+ {id:34,category:"Nails",name:"Rubber Base Plain / French",price:200,description:"French supplied price R250."},
+ {id:35,category:"Nails",name:"Full Set with Gel",price:300,description:""},
+ {id:36,category:"Hairstyles",name:"Straight Snoep with 7 Lines",price:80,description:"Please confirm spelling and service details."},
+ {id:37,category:"Hairstyles",name:"Straight Back Normal / Straight Up",price:200,description:"Supplied menu listed R200 / R280."},
+ {id:38,category:"Hairstyles",name:"Tribal Braids / Knotless / Koroba",price:500,description:"Supplied range R400–R500; confirm per style."},
+ {id:39,category:"Hairstyles",name:"French Curls",price:700,description:"Short French Curls supplied at R400."}
+];
+const KEY_SERVICES="bt_services_v1", KEY_PROMOS="bt_promos_v1";
+let services=load(KEY_SERVICES,DEFAULT_SERVICES), promos=load(KEY_PROMOS,[]);
+function load(k,fallback){try{const x=localStorage.getItem(k);return x?JSON.parse(x):structuredClone(fallback)}catch(e){return structuredClone(fallback)}}
+function save(){localStorage.setItem(KEY_SERVICES,JSON.stringify(services));localStorage.setItem(KEY_PROMOS,JSON.stringify(promos))}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function money(n){return "R"+Number(n).toLocaleString("en-ZA")}
+function activePromos(){const today=new Date().toISOString().slice(0,10);return promos.filter(p=>p.active!==false&&p.start<=today&&p.end>=today)}
+function render(){
+ const groups={};services.forEach(s=>(groups[s.category]??=[]).push(s));
+ document.getElementById("serviceList").innerHTML=Object.entries(groups).map(([cat,items])=>`<article class="card"><h3>${esc(cat)}</h3>${items.map(s=>`<div class="service"><span>${esc(s.name)}${s.description?`<div class="note">${esc(s.description)}</div>`:""}</span><span class="price">${money(s.price)}</span></div>`).join("")}</article>`).join("");
+ document.getElementById("clientService").innerHTML='<option value="">Choose a service</option>'+services.map(s=>`<option value="${esc(s.name)}">${esc(s.name)} — ${money(s.price)}</option>`).join("");
+ const active=activePromos();
+ document.getElementById("promoList").innerHTML=active.length?active.map(p=>`<article class="promo"><span class="pill">Limited-time offer</span><h3 style="margin-top:12px">${esc(p.title)}</h3><p>${esc(p.service)}</p><div class="price">${money(p.price)} <span class="note" style="text-decoration:line-through">${money(p.regular)}</span></div><p class="note">${esc(p.description||"")}</p><p class="note">Valid ${esc(p.start)} to ${esc(p.end)}</p><a class="button" href="#book">Book this offer</a></article>`).join(""):'<div class="card"><p class="muted">There are no active special offers at the moment. Please check back soon.</p></div>';
+ document.getElementById("offerChoice").innerHTML='<option value="">No special offer</option>'+active.map(p=>`<option value="${esc(p.title)}">${esc(p.title)} — ${money(p.price)}</option>`).join("");
+ renderAdmin();
+}
+function renderAdmin(){
+ document.getElementById("adminServices").innerHTML=services.map(s=>`<div class="adminrow"><div><label>Service</label><input data-id="${s.id}" data-field="name" value="${esc(s.name)}"><label>Category</label><input data-id="${s.id}" data-field="category" value="${esc(s.category)}"></div><div><label>Price (R)</label><input type="number" min="0" data-id="${s.id}" data-field="price" value="${Number(s.price)}"><label>Description</label><input data-id="${s.id}" data-field="description" value="${esc(s.description||"")}"></div><button class="danger" type="button" data-delete-service="${s.id}">Delete</button></div>`).join("");
+ document.getElementById("adminPromos").innerHTML=promos.length?promos.map(p=>`<div class="adminrow"><div><strong>${esc(p.title)}</strong><div class="note">${esc(p.service)} · ${esc(p.start)} to ${esc(p.end)}</div></div><div>${money(p.price)} <span class="note">was ${money(p.regular)}</span><div class="note">${p.active===false?"Inactive":"Enabled"}</div></div><div class="actions"><button class="secondary" data-toggle-promo="${p.id}" type="button">${p.active===false?"Activate":"Deactivate"}</button><button class="danger" data-delete-promo="${p.id}" type="button">Delete</button></div></div>`).join(""):'<p class="muted">No promotions created yet.</p>';
+}
+document.getElementById("adminToggle").addEventListener("click",()=>{const p=document.getElementById("adminPanel");p.classList.toggle("hidden");if(!p.classList.contains("hidden"))p.scrollIntoView({behavior:"smooth"})});
+document.getElementById("serviceForm").addEventListener("submit",e=>{e.preventDefault();services.push({id:Date.now(),name:document.getElementById("newServiceName").value.trim(),category:document.getElementById("newServiceCategory").value.trim(),price:Number(document.getElementById("newServicePrice").value),description:document.getElementById("newServiceDesc").value.trim()});save();e.target.reset();render()});
+document.getElementById("adminServices").addEventListener("change",e=>{const el=e.target;if(!el.dataset.id)return;const s=services.find(x=>x.id==el.dataset.id);if(!s)return;s[el.dataset.field]=el.dataset.field==="price"?Number(el.value):el.value;save();render()});
+document.getElementById("adminServices").addEventListener("click",e=>{const id=e.target.dataset.deleteService;if(!id)return;if(confirm("Delete this service?")){services=services.filter(s=>s.id!=id);save();render()}});
+document.getElementById("promoForm").addEventListener("submit",e=>{e.preventDefault();const regular=Number(document.getElementById("promoRegular").value),price=Number(document.getElementById("promoPrice").value),start=document.getElementById("promoStart").value,end=document.getElementById("promoEnd").value;if(price>regular){alert("The special price should not be higher than the regular price.");return}if(end<start){alert("The end date must be on or after the start date.");return}promos.push({id:Date.now(),title:document.getElementById("promoTitle").value.trim(),service:document.getElementById("promoService").value.trim(),regular,price,start,end,description:document.getElementById("promoDesc").value.trim(),active:true});save();e.target.reset();render();alert("Promotion saved. It will appear publicly during its date range.")});
+document.getElementById("adminPromos").addEventListener("click",e=>{const t=e.target.dataset.togglePromo,d=e.target.dataset.deletePromo;if(t){const p=promos.find(x=>x.id==t);if(p)p.active=p.active===false?true:false}else if(d){if(!confirm("Delete this promotion?"))return;promos=promos.filter(x=>x.id!=d)}else return;save();render()});
+document.getElementById("bookingForm").addEventListener("submit",e=>{e.preventDefault();const name=document.getElementById("clientName").value.trim(),phone=document.getElementById("clientPhone").value.trim(),service=document.getElementById("clientService").value,date=document.getElementById("clientDate").value,time=document.getElementById("clientTime").value,offer=document.getElementById("offerChoice").value,notes=document.getElementById("clientNotes").value.trim();const msg=["✨ *BRILLIANT TOUCH BOOKING REQUEST* ✨","",`*Name:* ${name}`,`*Phone:* ${phone}`,`*Service:* ${service}`,`*Preferred date:* ${date}`,`*Preferred time:* ${time}`,offer?`*Special offer:* ${offer}`:"","*Deposit:* R100",`*Pay deposit:* ${PAY_LINK}`,notes?`*Notes:* ${notes}`:"","Please confirm availability and the appointment once the deposit has been checked."].filter(Boolean).join("\n");window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(msg),"_blank","noopener")});
+document.getElementById("exportData").addEventListener("click",()=>{const blob=new Blob([JSON.stringify({services,promos},null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="brilliant-touch-website-backup.json";a.click();URL.revokeObjectURL(url)});
+document.getElementById("resetData").addEventListener("click",()=>{if(!confirm("Reset all local changes and restore the starting menu?"))return;services=structuredClone(DEFAULT_SERVICES);promos=[];save();render()});
+document.getElementById("year").textContent=new Date().getFullYear();
+const dateInput=document.getElementById("clientDate");dateInput.min=new Date().toISOString().slice(0,10);
+render();
+</script>
+</body>
+</html>
